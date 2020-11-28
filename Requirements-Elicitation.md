@@ -4,73 +4,73 @@
 * This project is not commercial
 
 # Requirements Specifications
-## User Requirements
-* Is authentication required?
-* Will user's search history be saved?
-* What is input data?
-* What is output data?
-* What does a user expect to understand from the output?
-* How outputs will be visualized?
-* Will users choose to save results?
-
 ## Functional Requirements
+
+### Business rules
+1. What the system is supposed to do?  
+2. What are the features to achieve the goals?  
+  2.1.	What does this feature need to do?  
+  2.2.	What is the end result of doing this?  
+  2.3.	What happens next?  
+
+### Authentication
+3. What is required to register to the system?  
+4. What is required to login to the system?  
+
+### Authorization
+5. What kind of users is the system going to have? (admin, customer). 
+6. What contents are going to be allowed to be created by what users?  
+7. What contents are going to be allowed to be deleted by what users?  
+8. What contents are going to be allowed to be updated by what users?  
+9. What contents are going to be allowed to be read by what users?  
+
+### Audit tracking (if it is required)
+10. What data is required to be tracked by whom?  
+
+### Searching/reporting requirements. 
+11. What can be searched?  
+12. What can be reported to the users? 
+ 
+### Historical data and Database. 
+13. What is the expected size of data saved in Database?  
+14. What kind of data is going to be in Database except for user data?  
+15. What is the time interval for the system should query data from API? (it is known that Twitter API return twits from the last couple of weeks). 
+### Backup and recovery. 
+16. What is the time interval for the system user should backup?  
+
 
 
 ## Non-functional Requirements
-1.	Are there any performance requirements?
-a.	Number of concurrent users or operations? 
-b.	Response times
-i.	What would be a reasonable amount of time that you would expect to wait for the XXXXX page to appear after logging in (long enough to look at your watch, long enough to get a cup of coffee?)  
-ii.	What would be the maximum amount of time?   
-iii.	What would be a reasonable amount of time that you would expect to wait for edit results (query results), (5 minutes, 1 hour, overnight)?  
-iv.	What would be the maximum amount of time?
-c.	Timing relationships
-i.	What is your schedule of operation in relation to the data / functions of this system?  
-ii.	For example, do you have regular weekly / monthly reports that utilize information from this system?  
-iii.	Do you have a regular billing cycle that requires data from this system?
-d.	Database requirements?
-i.	Is there an existing database or data format that must be referenced / accessed / utilized from another system in conjunction with this process/system?  Please provide any documentation for these. 
-e.	Any other similar requirements?
-2.	Are there any security requirements?
-a.	Integrity/Privacy requirements?
-i.	Who should have access to the data?
-ii.	Are there any governmental privacy agreements to which we must adhere (FERPA, etc.)?
-b.	User authentication or authorization requirements
-i.	Should the information require user accounts or is it open to the public?
-ii.	How will user authorization be assigned?
-c.	Security or privacy policies
-i.	Are there any federal or state guidelines to which the program must adhere?
-3.	Are there any software quality attribute requirements (see SRS for definitions)?
-a.	Availability
-i.	What is the percentage of “up time” for the system?
-b.	Efficiency
-i.	Who are the people who will be using this application? Where will they be accessing this data from? What kind of internet connection lines will they be using? (eg: like customer service reps, answering customer phone calls (call volume?); through office networks or  using modems from home etc)
-c.	Flexibility
-i.	Will we need to add new features?
-ii.	Will this be used as a model for other projects?
-iii.	How easy will it be to modify features?
-d.	Integrity
-i.	How will we resist unauthorized entry?
-ii.	How will we need to protect the privacy of the data?
-e.	Interoperability
-i.	Will this program need to talk to other software applications?
-ii.	How often?
-f.	Reliability
-i.	What are some of the crucial areas where if the system displays incorrect data, would affect you or your clients the most?
-g.	Usability
-i.	What kind of resolutions do most of the users have on their systems (800x 600 etc)? Any standards?
-ii.	Does the application need to cater to ADA rules? Is there any specific color scheme that needs to be adhered to?
-iii.	What kind of backgrounds do people have who will be accessing this application? Their computer skills? (helpful in determining online help links)
-h.	Maintainability
-i.	How easy will it be to correct a problem in the software?
-i.	Reusability
-i.	Are there any other areas that may have similar functions where we can re-use this application?
-4.	Are there any documentation and training requirements?
+1. Are there any performance requirements?  
+  1.1. Number of concurrent users or operations?   
+  1.2. What would be a reasonable amount of time that you would expect to wait for the XXXXX page to appear after logging in.
+  1.3. What would be a reasonable amount of time that you would expect to wait for get results?  
+ 
+2. Are there any security requirements?  
+  2.1. Who should have access to the data?  
+  2.2. Are there any governmental privacy agreements to which we must adhere (GDPR)?  
+  2.3. How will user authorization be assigned?  
 
+3. Are there any software quality attribute requirements?  
+  **Flexibility**  
+  3.1. Will we need to add new features?  
+  3.2. Will this be used as a model for other projects?  
+  3.3. How easy will it be to modify features?  
+  **Integrity**  
+  3.4. How will we resist unauthorized entry?  
+  3.5. How will we need to protect the privacy of the data?  
+  **Reliability**  
+  3.8. What are some of the crucial areas where if the system displays incorrect data?  
+  **Maintainability**  
+  3.12. How easy will it be to correct a problem in the software?  
+ 
+4. Searching/reporting requirements. 
+  4.1. How the users supposed to search? (input, dropdown)  
+  4.2. How the users get reports?  
+  4.3. How the results should be displayed?  
 
-
-
-
+5. Database.  
+  5.1. How the system is going query data from the API?  
 
 
 
