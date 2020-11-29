@@ -43,8 +43,7 @@
 ## Non-functional Requirements
 1. Are there any performance requirements?  
   1.1. Number of concurrent users or operations?   
-  1.2. What would be a reasonable amount of time that you would expect to wait for the XXXXX page to appear after logging in  
-  1.3. What would be a reasonable amount of time that you would expect to wait for get results?  
+  1.2. What would be a reasonable amount of time that you would expect to wait for get results?  
  
 2. Are there any security requirements?  
   2.1. Who should have access to the data?  
