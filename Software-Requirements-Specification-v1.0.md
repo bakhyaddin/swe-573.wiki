@@ -31,50 +31,45 @@
 |FR 1.4   |User can logout                                                              |
 |FR 1.5   |User can delete his/her account                                              |
 
-## 2. Audit tracking
 
-|Req No.  |Requirement                  |
-|---------|-----------------------------|
-|FR 2.1   |There will be no audit system|
-
-## 3. Searching
+## 2. Searching
 
 |Req No.  |Requirement                                             |
 |---------|--------------------------------------------------------|
-|FR 3.1   |User can search for a particular topic                  |
-|FR 3.2   |System searches for the selected keyword in the database|
+|FR 2.1   |User can search for a particular topic                  |
+|FR 2.2   |System searches for the selected keyword in the database|
 
-## 4. Reporting/Results
+## 3. Reporting/Results
 
 |Req No.  |Requirement                                                                  |
 |---------|-----------------------------------------------------------------------------|
-|FR 4.1   |Corresponding twit's text will be presented according to the searched keyword|
-|FR 4.2   |Users will be able to go to the twit itself on Twitter                       |
-|FR 4.3   |Results will be represented in a predefined form of charts illustrating the most used entities processed from Wikidata|
-|FR 4.4   |Users can save results or make a request to get them to their email          |
+|FR 3.1   |Corresponding twit's text will be presented according to the searched keyword|
+|FR 3.2   |Users will be able to go to the twit itself on Twitter                       |
+|FR 3.3   |Results will be represented in a predefined form of charts illustrating the most used entities processed from Wikidata|
+|FR 3.4   |Users can save results or make a request to get them to their email          |
  
-## 5. Database
+## 4. Database
 
 |Req No.  |Requirement                                                                          |
 |---------|-------------------------------------------------------------------------------------|
-|FR 5.1   |System saves new keywords to the Database as new keywords are searched               |
-|FR 5.2   |System saves fetched twits to the Database according to the keyword list periodically|
-|FR 5.3   |System saves user data into Database                                                 |
-|FR 5.4   |User can save their search history into the Database as long as they prompt it       |
+|FR 4.1   |System saves new keywords to the Database as new keywords are searched               |
+|FR 4.2   |System saves fetched twits to the Database according to the keyword list periodically|
+|FR 4.3   |System saves user data into Database                                                 |
+|FR 4.4   |User can save their search history into the Database as long as they prompt it       |
 
-## 6. History
+## 5. History
 
 |Req No.  |Requirement                                               |
 |---------|----------------------------------------------------------|
-|FR 6.1   |Users can display the results that they have already saved|
-|FR 6.2   |Users can delete their search history                     |
+|FR 5.1   |Users can display the results that they have already saved|
+|FR 5.2   |Users can delete their search history                     |
 
 
-## 7. Backup and recovery
+## 6. Backup and recovery
 
 |Req No.  |Requirement                                  |
 |---------|---------------------------------------------|
-|FR 7.1   |System will backup the Database periodically |
-|FR 7.2   |Database will be recovered in case data loss |
+|FR 6.1   |System will backup the Database periodically |
+|FR 6.2   |Database will be recovered in case data loss |
 
 
