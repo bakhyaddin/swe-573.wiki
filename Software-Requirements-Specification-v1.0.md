@@ -87,3 +87,39 @@
 |---------|--------------------------------------------------------------------------------|-----------------|
 |NF 4.1   |System fetches data with help of some Python libraries from the API periodically|FR 4.2
 
+
+# Scenarios
+## User
+### Sign up
+1. User provides credentials
+2. User gets an email for email confirmation
+3. User clicks on the received link to and redirect him/her to the login page
+
+### Login
+1. User provides email and password
+2. System authenticates user and generates a JWT token, and return it
+3. If user is authenticated successfully web app redirect user to the main page
+
+### Logout
+1. User triggers logout action
+2. Web app removes the JWT token from the app
+
+## Search and results
+### Keyword already exists in the database
+1. User provides the system with a keyword, start date, end date, repost type
+2. System authorize the user with the JWT token
+3. System gets results from the database if it is already in the Database
+4. System does entity linking
+5. System creates prompted results
+6. System returns the results
+7. User either saves or makes a request to get results to his/her email
+
+### Keyword does not exist in the database
+1. User provides the system with a keyword, start date, end date, repost type
+2. System authorize the user with the JWT token
+3. System makes a request to the API to fetch data
+4. After fetching data Systems saves the keyword as a fetch-periodically-record
+5. System does entity linking
+6. System creates prompted results
+7. System returns the results
+8. User either saves or makes a request to get results to his/her email
