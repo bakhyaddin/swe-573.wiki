@@ -123,3 +123,8 @@
 6. System creates prompted results
 7. System returns the results
 8. User either saves or makes a request to get results to his/her email
+
+## External Services:
+1. Twitter API
+2. WikiData API
+3. TagMe API
