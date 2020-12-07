@@ -1,3 +1,26 @@
+- [Functional requirements](#functional-requirements)
+  * [1. Authentication and Authorization](#1-authentication-and-authorization)
+  * [2. Searching](#2-searching)
+  * [3. Reporting/Results](#3-reporting-results)
+  * [4. Database](#4-database)
+  * [5. History](#5-history)
+  * [6. Backup and recovery](#6-backup-and-recovery)
+- [Non-functional requirements](#non-functional-requirements)
+  * [1. Authentication and Authorization](#1-authentication-and-authorization-1)
+  * [2. Searching](#2-searching-1)
+  * [3. Reporting/Results](#3-reporting-results-1)
+  * [4. Database](#4-database-1)
+- [Scenarios](#scenarios)
+  * [User](#user)
+    + [Sign up](#sign-up)
+    + [Login](#login)
+    + [Logout](#logout)
+  * [Search and results](#search-and-results)
+    + [Keyword already exists in the database](#keyword-already-exists-in-the-database)
+    + [Keyword does not exist in the database](#keyword-does-not-exist-in-the-database)
+- [External Services:](#external-services)
+
+
 # Functional requirements
 ## 1. Authentication and Authorization
 
@@ -124,7 +147,7 @@
 7. System returns the results
 8. User either saves or makes a request to get results to his/her email
 
-## External Services:
+# External Services
 1. Twitter API
 2. WikiData API
 3. TagMe API
