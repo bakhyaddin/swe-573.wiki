@@ -45,11 +45,8 @@
 
 |Req No.  |Requirement                                                                                                           |
 |---------|----------------------------------------------------------------------------------------------------------------------|
-|FR 3.1   |Corresponding twit's text will be presented according to the searched keyword                                         |
-|FR 3.2   |Users will be able to go to the twit itself on Twitter                                                                |
-|FR 3.3   |System will do entity linking                                                                                         |
-|FR 3.4   |System will represent the most used entities in charts or a graph                                                     |
-|FR 3.5   |Users can save results or make a request to get them to their email                                                   |
+|FR 3.1   |Corresponding twit's text, date and sentiment result will be presented according to the searched keyword              |
+|FR 3.2   |Users will choose in forms to get results (Bigram, Sentiment, WordCloud)                                              |
  
 ## 4. Database
 
@@ -58,22 +55,15 @@
 |FR 4.1   |System saves new keywords to the Database as new keywords are searched               |
 |FR 4.2   |System saves fetched twits to the Database according to the keyword list periodically|
 |FR 4.3   |System saves user data into Database                                                 |
-|FR 4.4   |User can save their search history into the Database as long as they prompt it       |
+|FR 4.4   |User's search history will be saved in the Database                                  |
 
 ## 5. History
 
 |Req No.  |Requirement                                               |
 |---------|----------------------------------------------------------|
-|FR 5.1   |Users can display the results that they have already saved|
+|FR 5.1   |Users can display the results                             |
 |FR 5.2   |Users can delete their search history                     |
 
-
-## 6. Backup and recovery
-
-|Req No.  |Requirement                                  |
-|---------|---------------------------------------------|
-|FR 6.1   |System will backup the Database periodically |
-|FR 6.2   |Database will be recovered in case data loss |
 
 
 # Non-functional requirements
@@ -100,9 +90,8 @@
 |Req No.  |Requirement                                                                  |Corresponding FR.|
 |---------|-----------------------------------------------------------------------------|-----------------|
 |NF 3.1   |Twits will be illustrated in a table                                         |FR 3.1           |
-|Nf 3.2   |Users will go to the twits by clicking of an action on the table             |FR 3.2           |
-|NF 3.3   |System will do entity linking using linking using Wikidata entities          |FR 3.3           |
-|NF 3.4   |Entity linking will be done SoBigData platform                               |FR 3.3           |
+|Nf 3.2   |Users will choose result types from the list                                 |FR 3.2           |
+
 
 ## 4. Database
 
@@ -120,7 +109,7 @@
 
 ### Login
 1. User provides email and password
-2. System authenticates user and generates a JWT token, and return it
+2. System authenticates user and generates a JWT token, and returns it
 3. If user is authenticated successfully web app redirect user to the main page
 
 ### Logout
@@ -129,25 +118,21 @@
 
 ## Search and results
 ### Keyword already exists in the database
-1. User provides the system with a keyword, start date, end date, repost type
+1. User provides the system with a keyword, repost type
 2. System authorize the user with the JWT token
 3. System gets results from the database if it is already in the Database
-4. System does entity linking
-5. System creates prompted results
-6. System returns the results
-7. User either saves or makes a request to get results to his/her email
+4. System creates prompted results
+5. System returns the results
+6. System saves the results
 
 ### Keyword does not exist in the database
-1. User provides the system with a keyword, start date, end date, repost type
+1. User provides the system with a keyword, repost type
 2. System authorize the user with the JWT token
 3. System makes a request to the API to fetch data
 4. After fetching data Systems saves the keyword as a fetch-periodically-record
-5. System does entity linking
-6. System creates prompted results
-7. System returns the results
-8. User either saves or makes a request to get results to his/her email
+5. System creates prompted results
+6. System returns the results
+7. System saves the results
 
 # External Services
 1. Twitter API
-2. WikiData API
-3. TagMe API
