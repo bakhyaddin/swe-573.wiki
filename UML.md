@@ -1,6 +1,6 @@
 # ERD
 
-![ERD](https://github.com/bakhyaddin/swe-573/tree/master/assets/umls/ERD.png)
+![ERD](https://github.com/bakhyaddin/swe-573/blob/master/assets/mockups/ERD.png)
 
 # Context Diagram
 
