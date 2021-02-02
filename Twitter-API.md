@@ -9,4 +9,6 @@ access_token
 token_secret   
 bearer_token   
 
-There is recommended python library which is called ```lib```
+There is recommended python library which is called ```twipy```.  In this project, code examples from there the following link is used to make request and results.   
+
+https://github.com/twitterdev/Twitter-API-v2-sample-code
