@@ -1,6 +1,6 @@
 # Login and Sign Up page
 
-![login](https://github.com/bakhyaddin/swe-573/blob/master/images/login-signup.png)
+![login](https://github.com/bakhyaddin/swe-573/blob/master/assets/mockup/auth_1.png)
 
 # Main Page
 
