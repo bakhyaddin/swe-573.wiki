@@ -4,7 +4,6 @@
   * [3. Reporting/Results](#3-reporting-results)
   * [4. Database](#4-database)
   * [5. History](#5-history)
-  * [6. Backup and recovery](#6-backup-and-recovery)
 - [Non-functional requirements](#non-functional-requirements)
   * [1. Authentication and Authorization](#1-authentication-and-authorization-1)
   * [2. Searching](#2-searching-1)
