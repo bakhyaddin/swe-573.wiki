@@ -1,4 +1,3 @@
 # Effort Track
 
-
-[[assets/tracker/2020.pdf|alt=2020]]
+<img src="assets/tracker/2020.pdf" />
